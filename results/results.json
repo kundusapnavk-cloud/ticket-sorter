@@ -1,0 +1,1133 @@
+{
+  "baseline": {
+    "summary": {
+      "mode": "baseline",
+      "valid_json_percent": 100.0,
+      "category_accuracy_percent": 72.5,
+      "urgency_accuracy_percent": 67.5,
+      "both_correct_percent": 50.0,
+      "peak_training_memory_gb": "n/a",
+      "training_minutes": "n/a",
+      "trainable_params": "n/a",
+      "batch_size": 4,
+      "gradient_accumulation": 1,
+      "gpu": "Tesla T4"
+    },
+    "predictions": [
+      {
+        "message": "The new home screen is a big improvement, well done to the designers.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "I typed my billing address wrong, the postcode is off by one digit. Could you fix it on the invoice?",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "Will there ever be a version for smart watches? I'd use it for my shopping list.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "The care label on my jumper has completely faded after one wash. How should I be cleaning it?",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": false
+      },
+      {
+        "message": "Can my teenage son have his own login, or does he have to be 18?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Where do I see how long I've been a member?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Password reset karne ke baad bhi login nahi ho raha, bolta hai account locked. Main kuch bhi access nahi kar pa rahi.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Sorting by \"newest\" shows things from 2019 first.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "ugh your site wont take my promo code. its the one from your own newsletter!!",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": false
+      },
+      {
+        "message": "Do you have wheelchairs to borrow at the big shop near the station?",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "got someone elses vitamins in my box instead of the tea i orderd lol",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "i signed up with a typo in my email. still logged in on my phone but id like to fix it",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "We leave for our honeymoon the day after tomorrow and the suitcases we ordered haven't even been dispatched. When we bought them, the page promised they'd be with us in three days, so we gave our old ones to my brother. We've been refreshing the order page since breakfast and it only says \"preparing\". Is there any chance of sending them by express, or could we collect them somewhere ourselves?",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Kya main order karte waqt delivery ka time slot choose kar sakti hoon?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "App mein cart ka icon galat number dikhata hai, 2 item hote hain aur 7 likha aata hai",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "does the rice cooker come with a measuring cup",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "Two of your shop assistants were chatting and ignored the queue for ten minutes. Not good enough.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": false
+      },
+      {
+        "message": "Profile mein nickname dikhana hai ya asli naam, dono allowed hai?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The live chat window covers the menu on my phone and there's no X to close it. I found out by accident that if I turn the phone sideways the window moves over a bit and I can just about reach the menu behind it, so that's what I've been doing all week. It isn't the end of the world, but my mum has the same phone and she simply gave up. It started around the time you added the little waving robot.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "The app has a photo of my parcel on a doorstep. That is not my doorstep, and nobody on my street has seen it.",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "My order was meant to come on Friday and now it's Sunday. Any idea what's going on?",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "I was wondering if you could help. There are purchases in my history from last night that I know nothing about, and my password no longer works.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Website pe store ka address purana hai, main wahan pahunchi to dukaan hi nahi thi. Update kar dijiye.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": false
+      },
+      {
+        "message": "You have me down as \"Mrs\" and there is no way to pick anything else. I have a doctorate and I'm not married. Sort it out!",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "The plant pot came cracked down one side. It still holds soil but I'd prefer an undamaged one.",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Is there an extra fee for delivery to a village outside the city?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "I've sent four letters asking for your accessibility policy and have yet to receive a single answer.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "My grandmother adores the slippers I bought her. Just thought you'd like to know!",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Quick one: if I upgrade halfway through the year, do you only charge the difference?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Can I pay in instalments without a credit card?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The ladder I bought from you snapped while I was standing on it. I'm bruised but all right. Please stop selling them.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "Please take my old home address off my profile. The delete button next to it doesn't respond.",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I'd like next month's membership fee to come out of my savings account rather than my current account, but there's no option to change it.",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "Money has left my bank three times for a single pair of socks.",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "how do you zoom in on pictures in the app?",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Nothing opens. Not the app, not the site. Just \"server error 500\" since this morning.",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "the update deleted every draft review and all the photos i had stored in the app, is there any way to get them back??",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Which courier company do you use?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Bill pe GST number add karne ka option hota hai kya? Agle mahine office ke liye kharidna hai.",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I sent the coat back in good condition and kept the slip from the post office. Then a very pleasant lady told me on the phone that the refund had been sent. That was a month ago. My bank has looked twice and says nothing is on its way. I don't like to make a fuss, but I'm a pensioner and I really do count on that money. Could somebody please look into what happened?",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      }
+    ]
+  },
+  "lora": {
+    "summary": {
+      "mode": "lora",
+      "valid_json_percent": 100.0,
+      "category_accuracy_percent": 92.5,
+      "urgency_accuracy_percent": 97.5,
+      "both_correct_percent": 90.0,
+      "peak_training_memory_gb": 3.32,
+      "training_minutes": 2.04,
+      "trainable_params": 4358144,
+      "batch_size": 4,
+      "gradient_accumulation": 1,
+      "gpu": "Tesla T4"
+    },
+    "predictions": [
+      {
+        "message": "The new home screen is a big improvement, well done to the designers.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I typed my billing address wrong, the postcode is off by one digit. Could you fix it on the invoice?",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Will there ever be a version for smart watches? I'd use it for my shopping list.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "The care label on my jumper has completely faded after one wash. How should I be cleaning it?",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Can my teenage son have his own login, or does he have to be 18?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Where do I see how long I've been a member?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "Password reset karne ke baad bhi login nahi ho raha, bolta hai account locked. Main kuch bhi access nahi kar pa rahi.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Sorting by \"newest\" shows things from 2019 first.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "ugh your site wont take my promo code. its the one from your own newsletter!!",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Do you have wheelchairs to borrow at the big shop near the station?",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "got someone elses vitamins in my box instead of the tea i orderd lol",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "i signed up with a typo in my email. still logged in on my phone but id like to fix it",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "We leave for our honeymoon the day after tomorrow and the suitcases we ordered haven't even been dispatched. When we bought them, the page promised they'd be with us in three days, so we gave our old ones to my brother. We've been refreshing the order page since breakfast and it only says \"preparing\". Is there any chance of sending them by express, or could we collect them somewhere ourselves?",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Kya main order karte waqt delivery ka time slot choose kar sakti hoon?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "App mein cart ka icon galat number dikhata hai, 2 item hote hain aur 7 likha aata hai",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "does the rice cooker come with a measuring cup",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Two of your shop assistants were chatting and ignored the queue for ten minutes. Not good enough.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Profile mein nickname dikhana hai ya asli naam, dono allowed hai?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The live chat window covers the menu on my phone and there's no X to close it. I found out by accident that if I turn the phone sideways the window moves over a bit and I can just about reach the menu behind it, so that's what I've been doing all week. It isn't the end of the world, but my mum has the same phone and she simply gave up. It started around the time you added the little waving robot.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The app has a photo of my parcel on a doorstep. That is not my doorstep, and nobody on my street has seen it.",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "My order was meant to come on Friday and now it's Sunday. Any idea what's going on?",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I was wondering if you could help. There are purchases in my history from last night that I know nothing about, and my password no longer works.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Website pe store ka address purana hai, main wahan pahunchi to dukaan hi nahi thi. Update kar dijiye.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "You have me down as \"Mrs\" and there is no way to pick anything else. I have a doctorate and I'm not married. Sort it out!",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "The plant pot came cracked down one side. It still holds soil but I'd prefer an undamaged one.",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Is there an extra fee for delivery to a village outside the city?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I've sent four letters asking for your accessibility policy and have yet to receive a single answer.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "My grandmother adores the slippers I bought her. Just thought you'd like to know!",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Quick one: if I upgrade halfway through the year, do you only charge the difference?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Can I pay in instalments without a credit card?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The ladder I bought from you snapped while I was standing on it. I'm bruised but all right. Please stop selling them.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Please take my old home address off my profile. The delete button next to it doesn't respond.",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I'd like next month's membership fee to come out of my savings account rather than my current account, but there's no option to change it.",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Money has left my bank three times for a single pair of socks.",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "how do you zoom in on pictures in the app?",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Nothing opens. Not the app, not the site. Just \"server error 500\" since this morning.",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "the update deleted every draft review and all the photos i had stored in the app, is there any way to get them back??",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Which courier company do you use?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Bill pe GST number add karne ka option hota hai kya? Agle mahine office ke liye kharidna hai.",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "I sent the coat back in good condition and kept the slip from the post office. Then a very pleasant lady told me on the phone that the refund had been sent. That was a month ago. My bank has looked twice and says nothing is on its way. I don't like to make a fuss, but I'm a pensioner and I really do count on that money. Could somebody please look into what happened?",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      }
+    ]
+  },
+  "qlora": {
+    "summary": {
+      "mode": "qlora",
+      "valid_json_percent": 100.0,
+      "category_accuracy_percent": 90.0,
+      "urgency_accuracy_percent": 92.5,
+      "both_correct_percent": 85.0,
+      "peak_training_memory_gb": 1.58,
+      "training_minutes": 2.29,
+      "trainable_params": 4358144,
+      "batch_size": 4,
+      "gradient_accumulation": 1,
+      "gpu": "Tesla T4"
+    },
+    "predictions": [
+      {
+        "message": "The new home screen is a big improvement, well done to the designers.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I typed my billing address wrong, the postcode is off by one digit. Could you fix it on the invoice?",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Will there ever be a version for smart watches? I'd use it for my shopping list.",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "The care label on my jumper has completely faded after one wash. How should I be cleaning it?",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Can my teenage son have his own login, or does he have to be 18?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Where do I see how long I've been a member?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "Password reset karne ke baad bhi login nahi ho raha, bolta hai account locked. Main kuch bhi access nahi kar pa rahi.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Sorting by \"newest\" shows things from 2019 first.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "ugh your site wont take my promo code. its the one from your own newsletter!!",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Do you have wheelchairs to borrow at the big shop near the station?",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "got someone elses vitamins in my box instead of the tea i orderd lol",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "i signed up with a typo in my email. still logged in on my phone but id like to fix it",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "We leave for our honeymoon the day after tomorrow and the suitcases we ordered haven't even been dispatched. When we bought them, the page promised they'd be with us in three days, so we gave our old ones to my brother. We've been refreshing the order page since breakfast and it only says \"preparing\". Is there any chance of sending them by express, or could we collect them somewhere ourselves?",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Kya main order karte waqt delivery ka time slot choose kar sakti hoon?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "App mein cart ka icon galat number dikhata hai, 2 item hote hain aur 7 likha aata hai",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "does the rice cooker come with a measuring cup",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Two of your shop assistants were chatting and ignored the queue for ten minutes. Not good enough.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Profile mein nickname dikhana hai ya asli naam, dono allowed hai?",
+        "expected_category": "account",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The live chat window covers the menu on my phone and there's no X to close it. I found out by accident that if I turn the phone sideways the window moves over a bit and I can just about reach the menu behind it, so that's what I've been doing all week. It isn't the end of the world, but my mum has the same phone and she simply gave up. It started around the time you added the little waving robot.",
+        "expected_category": "technical",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The app has a photo of my parcel on a doorstep. That is not my doorstep, and nobody on my street has seen it.",
+        "expected_category": "delivery",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "My order was meant to come on Friday and now it's Sunday. Any idea what's going on?",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I was wondering if you could help. There are purchases in my history from last night that I know nothing about, and my password no longer works.",
+        "expected_category": "account",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Website pe store ka address purana hai, main wahan pahunchi to dukaan hi nahi thi. Update kar dijiye.",
+        "expected_category": "other",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "You have me down as \"Mrs\" and there is no way to pick anything else. I have a doctorate and I'm not married. Sort it out!",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": false
+      },
+      {
+        "message": "The plant pot came cracked down one side. It still holds soil but I'd prefer an undamaged one.",
+        "expected_category": "delivery",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Is there an extra fee for delivery to a village outside the city?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I've sent four letters asking for your accessibility policy and have yet to receive a single answer.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": false,
+        "urgency_correct": true
+      },
+      {
+        "message": "My grandmother adores the slippers I bought her. Just thought you'd like to know!",
+        "expected_category": "other",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Quick one: if I upgrade halfway through the year, do you only charge the difference?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Can I pay in instalments without a credit card?",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "The ladder I bought from you snapped while I was standing on it. I'm bruised but all right. Please stop selling them.",
+        "expected_category": "other",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"other\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Please take my old home address off my profile. The delete button next to it doesn't respond.",
+        "expected_category": "account",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"account\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "I'd like next month's membership fee to come out of my savings account rather than my current account, but there's no option to change it.",
+        "expected_category": "billing",
+        "expected_urgency": "medium",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Money has left my bank three times for a single pair of socks.",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "how do you zoom in on pictures in the app?",
+        "expected_category": "technical",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Nothing opens. Not the app, not the site. Just \"server error 500\" since this morning.",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "the update deleted every draft review and all the photos i had stored in the app, is there any way to get them back??",
+        "expected_category": "technical",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"technical\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Which courier company do you use?",
+        "expected_category": "delivery",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"delivery\", \"urgency\": \"low\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      },
+      {
+        "message": "Bill pe GST number add karne ka option hota hai kya? Agle mahine office ke liye kharidna hai.",
+        "expected_category": "billing",
+        "expected_urgency": "low",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"medium\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": false
+      },
+      {
+        "message": "I sent the coat back in good condition and kept the slip from the post office. Then a very pleasant lady told me on the phone that the refund had been sent. That was a month ago. My bank has looked twice and says nothing is on its way. I don't like to make a fuss, but I'm a pensioner and I really do count on that money. Could somebody please look into what happened?",
+        "expected_category": "billing",
+        "expected_urgency": "high",
+        "raw_output": "{\"category\": \"billing\", \"urgency\": \"high\"}",
+        "valid_json": true,
+        "category_correct": true,
+        "urgency_correct": true
+      }
+    ]
+  }
+}
