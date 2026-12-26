@@ -71,5 +71,4 @@ python scripts/check_data.py
 ## Links
 
 - Base model: [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct)
-- Trained adapter: TODO
-- Demo video: TODO
+- Trained adapter: [Sapna-vk/ticket-sorter-lora](https://huggingface.co/Sapna-vk/ticket-sorter-lora)
